@@ -17,8 +17,6 @@ pytest .tests/
 cd ../..
 ```
 
-N.B. As of v0.0.1, the demic tests fail, complaining that 'NA' can't be typecast as an int.
-
 # Setup sunbeam for demic run
 
 Once everything is successfully installed and tested, we can move on to [Setup](https://sunbeam.readthedocs.io/en/latest/usage.html#setup). Activate the sunbeam environment and initialize a new project using test data,
